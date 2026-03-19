@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\client.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|solutionrelative:client.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\FinancialService.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|solutionrelative:FinancialService.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\Account_src.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|solutionrelative:Account_src.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\DepositService.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|solutionrelative:DepositService.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\DepositService_src.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|solutionrelative:DepositService_src.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\LoanService.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|solutionrelative:LoanService.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\LoanService_src.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|solutionrelative:LoanService_src.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\Account.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48094669-7DDA-4CFE-9C0C-3FFE65A117EB}|FinancialTransactionProcessingSystem.vcxproj|solutionrelative:Account.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "client.cpp",
+              "DocumentMoniker": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\client.cpp",
+              "RelativeDocumentMoniker": "client.cpp",
+              "ToolTip": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\client.cpp",
+              "RelativeToolTip": "client.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T15:30:34.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FinancialService.h",
+              "DocumentMoniker": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\FinancialService.h",
+              "RelativeDocumentMoniker": "FinancialService.h",
+              "ToolTip": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\FinancialService.h",
+              "RelativeToolTip": "FinancialService.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T15:26:34.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoanService_src.cpp",
+              "DocumentMoniker": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\LoanService_src.cpp",
+              "RelativeDocumentMoniker": "LoanService_src.cpp",
+              "ToolTip": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\LoanService_src.cpp",
+              "RelativeToolTip": "LoanService_src.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T15:21:50.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoanService.h",
+              "DocumentMoniker": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\LoanService.h",
+              "RelativeDocumentMoniker": "LoanService.h",
+              "ToolTip": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\LoanService.h",
+              "RelativeToolTip": "LoanService.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T15:19:15.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepositService_src.cpp",
+              "DocumentMoniker": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\DepositService_src.cpp",
+              "RelativeDocumentMoniker": "DepositService_src.cpp",
+              "ToolTip": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\DepositService_src.cpp",
+              "RelativeToolTip": "DepositService_src.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T15:13:52.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepositService.h",
+              "DocumentMoniker": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\DepositService.h",
+              "RelativeDocumentMoniker": "DepositService.h",
+              "ToolTip": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\DepositService.h",
+              "RelativeToolTip": "DepositService.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T15:11:27.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Account_src.cpp",
+              "DocumentMoniker": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\Account_src.cpp",
+              "RelativeDocumentMoniker": "Account_src.cpp",
+              "ToolTip": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\Account_src.cpp",
+              "RelativeToolTip": "Account_src.cpp",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T15:06:28.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Account.h",
+              "DocumentMoniker": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\Account.h",
+              "RelativeDocumentMoniker": "Account.h",
+              "ToolTip": "D:\\Vika_shivanshu\\Day7\\Ass2\\FinancialTransactionProcessingSystem\\Account.h",
+              "RelativeToolTip": "Account.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T15:02:53.974Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
